@@ -1,0 +1,44 @@
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\bin\Debug\net8.0-windows\Forms.exe
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\bin\Debug\net8.0-windows\Forms.deps.json
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\bin\Debug\net8.0-windows\Forms.runtimeconfig.json
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\bin\Debug\net8.0-windows\Forms.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\bin\Debug\net8.0-windows\Forms.pdb
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.Form1.resources
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.csproj.GenerateResource.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.GeneratedMSBuildEditorConfig.editorconfig
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.AssemblyInfoInputs.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.AssemblyInfo.cs
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.csproj.CoreCompileInputs.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\refint\Forms.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.pdb
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.genruntimeconfig.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\ref\Forms.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.csproj.AssemblyReference.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\bin\Debug\net8.0-windows\WinForms.DataVisualization.Utilities.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\bin\Debug\net8.0-windows\WinForms.DataVisualization.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\bin\Debug\net8.0-windows\Class.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\bin\Debug\net8.0-windows\Class.pdb
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.csproj.Up2Date
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\bin\Debug\net8.0-windows\Forms.exe
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\bin\Debug\net8.0-windows\Forms.deps.json
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\bin\Debug\net8.0-windows\Forms.runtimeconfig.json
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\bin\Debug\net8.0-windows\Forms.dll
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\bin\Debug\net8.0-windows\Forms.pdb
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\bin\Debug\net8.0-windows\WinForms.DataVisualization.Utilities.dll
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\bin\Debug\net8.0-windows\WinForms.DataVisualization.dll
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\bin\Debug\net8.0-windows\Class.dll
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\bin\Debug\net8.0-windows\Class.pdb
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.csproj.AssemblyReference.cache
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.Form1.resources
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.csproj.GenerateResource.cache
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.GeneratedMSBuildEditorConfig.editorconfig
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.AssemblyInfoInputs.cache
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.AssemblyInfo.cs
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.csproj.CoreCompileInputs.cache
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.csproj.Up2Date
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.dll
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\refint\Forms.dll
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.pdb
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\Forms.genruntimeconfig.cache
+E:\Users\Ulianich\Downloads\5\5\Survey\Forms\obj\Debug\net8.0-windows\ref\Forms.dll

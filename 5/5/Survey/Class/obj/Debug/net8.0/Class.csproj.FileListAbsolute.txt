@@ -1,0 +1,22 @@
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Class\bin\Debug\net8.0\Class.deps.json
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Class\bin\Debug\net8.0\Class.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Class\bin\Debug\net8.0\Class.pdb
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Class\obj\Debug\net8.0\Class.GeneratedMSBuildEditorConfig.editorconfig
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Class\obj\Debug\net8.0\Class.AssemblyInfoInputs.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Class\obj\Debug\net8.0\Class.AssemblyInfo.cs
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Class\obj\Debug\net8.0\Class.csproj.CoreCompileInputs.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Class\obj\Debug\net8.0\Class.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Class\obj\Debug\net8.0\refint\Class.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Class\obj\Debug\net8.0\Class.pdb
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\5\Survey\Class\obj\Debug\net8.0\ref\Class.dll
+E:\Users\Ulianich\Downloads\5\5\Survey\Class\bin\Debug\net8.0\Class.deps.json
+E:\Users\Ulianich\Downloads\5\5\Survey\Class\bin\Debug\net8.0\Class.dll
+E:\Users\Ulianich\Downloads\5\5\Survey\Class\bin\Debug\net8.0\Class.pdb
+E:\Users\Ulianich\Downloads\5\5\Survey\Class\obj\Debug\net8.0\Class.GeneratedMSBuildEditorConfig.editorconfig
+E:\Users\Ulianich\Downloads\5\5\Survey\Class\obj\Debug\net8.0\Class.AssemblyInfoInputs.cache
+E:\Users\Ulianich\Downloads\5\5\Survey\Class\obj\Debug\net8.0\Class.AssemblyInfo.cs
+E:\Users\Ulianich\Downloads\5\5\Survey\Class\obj\Debug\net8.0\Class.csproj.CoreCompileInputs.cache
+E:\Users\Ulianich\Downloads\5\5\Survey\Class\obj\Debug\net8.0\Class.dll
+E:\Users\Ulianich\Downloads\5\5\Survey\Class\obj\Debug\net8.0\refint\Class.dll
+E:\Users\Ulianich\Downloads\5\5\Survey\Class\obj\Debug\net8.0\Class.pdb
+E:\Users\Ulianich\Downloads\5\5\Survey\Class\obj\Debug\net8.0\ref\Class.dll

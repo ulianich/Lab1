@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "w8b56MaszL26IDODBnAInMDZuKIOz7xPSyPW1As+jTNS2oLW/roIkIOp6uJA/iqruvjqBnwg+FB9W5j2n+ylEQ==",
+  "success": true,
+  "projectFilePath": "E:\\Users\\Ulianich\\Downloads\\5\\5\\Survey\\Forms\\Forms.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ulianich\\.nuget\\packages\\winforms.datavisualization\\1.10.0\\winforms.datavisualization.1.10.0.nupkg.sha512"
+  ],
+  "logs": []
+}
