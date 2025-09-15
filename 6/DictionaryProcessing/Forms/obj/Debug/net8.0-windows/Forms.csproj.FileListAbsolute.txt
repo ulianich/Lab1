@@ -1,0 +1,66 @@
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.exe
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.deps.json
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.runtimeconfig.json
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.pdb
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Library.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Library.pdb
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.AssemblyReference.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.Игра.resources
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.Меню.resources
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.РаботаСоСловарём.resources
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.GenerateResource.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.GeneratedMSBuildEditorConfig.editorconfig
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.AssemblyInfoInputs.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.AssemblyInfo.cs
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.CoreCompileInputs.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.Up2Date
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\refint\Forms.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.pdb
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.genruntimeconfig.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\ref\Forms.dll
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.exe
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.deps.json
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.runtimeconfig.json
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.dll
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.pdb
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Library.dll
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Library.pdb
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.AssemblyReference.cache
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.Игра.resources
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.Меню.resources
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.РаботаСоСловарём.resources
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.GenerateResource.cache
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.GeneratedMSBuildEditorConfig.editorconfig
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.AssemblyInfoInputs.cache
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.AssemblyInfo.cs
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.CoreCompileInputs.cache
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.Up2Date
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.dll
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\refint\Forms.dll
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.pdb
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.genruntimeconfig.cache
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\ref\Forms.dll
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.exe
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.deps.json
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.runtimeconfig.json
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.dll
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Forms.pdb
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Library.dll
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\bin\Debug\net8.0-windows\Library.pdb
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.AssemblyReference.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.Игра.resources
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.Меню.resources
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.РаботаСоСловарём.resources
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.GenerateResource.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.GeneratedMSBuildEditorConfig.editorconfig
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.AssemblyInfoInputs.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.AssemblyInfo.cs
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.CoreCompileInputs.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.csproj.Up2Date
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.dll
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\refint\Forms.dll
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.pdb
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\Forms.genruntimeconfig.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Forms\obj\Debug\net8.0-windows\ref\Forms.dll

@@ -1,0 +1,33 @@
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Library\bin\Debug\net8.0\Library.deps.json
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Library\bin\Debug\net8.0\Library.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Library\bin\Debug\net8.0\Library.pdb
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.GeneratedMSBuildEditorConfig.editorconfig
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.AssemblyInfoInputs.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.AssemblyInfo.cs
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.csproj.CoreCompileInputs.cache
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\refint\Library.dll
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.pdb
+H:\УЧЕБНАЯ ПРАКТИКА\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\ref\Library.dll
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Library\bin\Debug\net8.0\Library.deps.json
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Library\bin\Debug\net8.0\Library.dll
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Library\bin\Debug\net8.0\Library.pdb
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.GeneratedMSBuildEditorConfig.editorconfig
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.AssemblyInfoInputs.cache
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.AssemblyInfo.cs
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.csproj.CoreCompileInputs.cache
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.dll
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Library\obj\Debug\net8.0\refint\Library.dll
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.pdb
+E:\Users\Ulianich\Downloads\6(1)\6\DictionaryProcessing\Library\obj\Debug\net8.0\ref\Library.dll
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Library\bin\Debug\net8.0\Library.deps.json
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Library\bin\Debug\net8.0\Library.dll
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Library\bin\Debug\net8.0\Library.pdb
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.GeneratedMSBuildEditorConfig.editorconfig
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.AssemblyInfoInputs.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.AssemblyInfo.cs
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.csproj.CoreCompileInputs.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.dll
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\refint\Library.dll
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\Library.pdb
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\6\DictionaryProcessing\Library\obj\Debug\net8.0\ref\Library.dll
