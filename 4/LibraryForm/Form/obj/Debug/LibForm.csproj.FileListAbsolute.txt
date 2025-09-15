@@ -1,0 +1,11 @@
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\bin\Debug\Form.exe.config
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\bin\Debug\Form.exe
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\bin\Debug\Form.pdb
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\LibForm.csproj.AssemblyReference.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\LibForm.Auth.resources
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\Form.Properties.Resources.resources
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\LibForm.csproj.GenerateResource.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\LibForm.csproj.CoreCompileInputs.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\Form.exe
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\Form.pdb
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\Form.MainGuest.resources

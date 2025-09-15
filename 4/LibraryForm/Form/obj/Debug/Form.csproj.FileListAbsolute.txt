@@ -1,0 +1,4 @@
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\Form.csproj.AssemblyReference.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\Form.Properties.Resources.resources
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\Form.csproj.GenerateResource.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\LibraryForm\Form\obj\Debug\Form.csproj.CoreCompileInputs.cache

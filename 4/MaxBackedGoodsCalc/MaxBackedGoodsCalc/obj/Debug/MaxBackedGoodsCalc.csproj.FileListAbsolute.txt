@@ -1,0 +1,10 @@
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\MaxBackedGoodsCalc\MaxBackedGoodsCalc\bin\Debug\MaxBackedGoodsCalc.exe.config
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\MaxBackedGoodsCalc\MaxBackedGoodsCalc\bin\Debug\MaxBackedGoodsCalc.exe
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\MaxBackedGoodsCalc\MaxBackedGoodsCalc\bin\Debug\MaxBackedGoodsCalc.pdb
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\MaxBackedGoodsCalc\MaxBackedGoodsCalc\obj\Debug\MaxBackedGoodsCalc.csproj.AssemblyReference.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\MaxBackedGoodsCalc\MaxBackedGoodsCalc\obj\Debug\MaxBackedGoodsCalc.Form1.resources
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\MaxBackedGoodsCalc\MaxBackedGoodsCalc\obj\Debug\MaxBackedGoodsCalc.Properties.Resources.resources
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\MaxBackedGoodsCalc\MaxBackedGoodsCalc\obj\Debug\MaxBackedGoodsCalc.csproj.GenerateResource.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\MaxBackedGoodsCalc\MaxBackedGoodsCalc\obj\Debug\MaxBackedGoodsCalc.csproj.CoreCompileInputs.cache
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\MaxBackedGoodsCalc\MaxBackedGoodsCalc\obj\Debug\MaxBackedGoodsCalc.exe
+E:\Users\Ulianich\Documents\Колледж\УП\Программы\4\MaxBackedGoodsCalc\MaxBackedGoodsCalc\obj\Debug\MaxBackedGoodsCalc.pdb
